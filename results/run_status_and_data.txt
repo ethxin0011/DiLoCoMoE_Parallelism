@@ -1,0 +1,9 @@
+# Final chain status (main grid)
+chain=done  gpu_hours=126.0  done=31/31  missing=[]
+
+# Data preparation (data_prep.py final line)
+done {'train_tokens': 1000000374, 'val_tokens': 10005769, 'docs': 978432, 'tokenizer': 'gpt2', 'dataset': 'HuggingFaceFW/fineweb-edu', 'subset': 'sample-10BT'}
+
+# Bench / throughput
+preset S  bench 27,634 tok/s  -> 4.0 h per run
+live 26,122 tok/s -> 4.3 h per run (first run, step 1760/6144)

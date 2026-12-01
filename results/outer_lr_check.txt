@@ -1,0 +1,10 @@
+sync baselines: moe=3.6773 dense=3.7631
+
+outer_lr   moe_val   moe_gap   dense_val dense_gap  MOE_PENALTY  agree_pre  merge_gap
+   0.4     3.9770   +0.2997     4.0411   +0.2780     +0.0217     0.9478    -0.0356
+   0.7     3.9290   +0.2517     3.9848   +0.2217     +0.0300     0.9531    -0.0189
+   1.0     3.9076   +0.2303     3.9656   +0.2025     +0.0278     0.9548    +0.0054
+
+penalty range: 0.0217 .. 0.0300 (seed noise on gaps ~0.008)
+best outer lr for MoE: 1.0 (gap +0.2303 vs +0.2517 at 0.7)
+VERDICT: MoE penalty robust to outer-lr tuning

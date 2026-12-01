@@ -1,0 +1,10 @@
+sync baseline final val : 3.6773
+H64 all         gap +0.2517  agree_pre 0.953  maxvio workers/merged 0.117/0.116
+H64 router_fast gap +0.2545  agree_pre 0.957  maxvio workers/merged 0.133/0.133
+H64 expert_slow gap +0.4645  agree_pre 0.948  maxvio workers/merged 0.139/0.136
+throughput 24,218 tok/s, peak GPU mem 10.0 GB, wall 4.69 h per K=4 run
+
+Decision:
+ - Schedule matters at H=64 (best: all, spread 0.213). Run the full main grid.
+ - Router agreement > 0.95 at H=64: expect effects mainly at H=256.
+ - Remaining main grid: 27 runs, ~112 GPU-hours (K=2 and dense runs are cheaper)
