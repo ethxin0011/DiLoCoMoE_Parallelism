@@ -1,0 +1,12 @@
+name,balance,K,H,seed,gap,moe_pen
+moe-aux_diloco_K4_H64_s0,aux,4,64,0,0.2517,0.03
+moe-aux_diloco_K4_H16_s0,aux,4,16,0,0.1867,0.0285
+moe-aux_diloco_K4_H256_s0,aux,4,256,0,0.3869,0.0333
+moe-free-avg_diloco_K4_H16_s0,free-avg,4,16,0,0.1869,0.0287
+moe-free-avg_diloco_K4_H64_s0,free-avg,4,64,0,0.2538,0.0321
+moe-free-avg_diloco_K4_H256_s0,free-avg,4,256,0,0.3782,0.0246
+moe-free-local_diloco_K4_H64_s0,free-local,4,64,0,0.2465,0.0248
+moe-free-local_diloco_K4_H256_s0,free-local,4,256,0,0.3784,0.0248
+moe-aux_diloco_K2_H64_s0,aux,2,64,0,0.1768,0.0228
+moe-aux_diloco_K2_H256_s0,aux,2,256,0,0.279,0.0187
+moe-aux_diloco_K4_H256_s1,aux,4,256,1,0.3784,0.0204

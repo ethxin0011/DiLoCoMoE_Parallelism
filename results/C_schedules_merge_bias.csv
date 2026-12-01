@@ -1,0 +1,15 @@
+name,balance,H,sched,merge,val,gap,merge_gap,agree,mv_final,mi,drift_router,drift_expert,comm_GB_per_worker
+moe-aux_diloco_K4_H16_s0,aux,16,all,uniform,3.864,0.1867,0.0015,0.9693,0.1041,0.4417,0.0232,0.022,120.2769
+moe-free-avg_diloco_K4_H16_s0,free-avg,16,all,uniform,3.8675,0.1869,0.0016,0.9689,0.0236,0.4308,0.0229,0.0225,120.2769
+moe-aux_diloco_K4_H64_expert_slow_s0,aux,64,expert_slow,uniform,4.1418,0.4645,0.1422,0.9485,0.1483,0.4511,0.045,0.1527,13.7618
+moe-aux_diloco_K4_H64_router_fast_s0,aux,64,router_fast,uniform,3.9318,0.2545,-0.0185,0.9574,0.1214,0.4295,0.0228,0.0589,30.0905
+moe-aux_diloco_K4_H64_s0,aux,64,all,uniform,3.929,0.2517,-0.0189,0.9531,0.1143,0.4235,0.0463,0.0591,30.0692
+moe-aux_diloco_K4_H64_token_s0,aux,64,all,token,3.9282,0.2509,-0.0192,0.9519,0.1108,0.4263,0.0465,0.0591,30.0692
+moe-free-avg_diloco_K4_H64_s0,free-avg,64,all,uniform,3.9344,0.2538,-0.0188,0.9516,0.0225,0.429,0.0452,0.0595,30.0692
+moe-free-local_diloco_K4_H64_s0,free-local,64,all,uniform,3.9271,0.2465,-0.0193,0.9521,0.0246,0.437,0.0454,0.0596,30.0692
+moe-aux_diloco_K4_H256_expert_slow_s0,aux,256,expert_slow,uniform,5.0118,1.3345,0.6365,0.9156,0.1169,0.4553,0.1093,0.5073,3.4404
+moe-aux_diloco_K4_H256_router_fast_s0,aux,256,router_fast,uniform,4.0591,0.3818,-0.0224,0.9441,0.1016,0.4345,0.047,0.149,7.5226
+moe-aux_diloco_K4_H256_s0,aux,256,all,uniform,4.0642,0.3869,-0.0217,0.9403,0.0952,0.4334,0.1027,0.1544,7.5173
+moe-aux_diloco_K4_H256_token_s0,aux,256,all,token,4.0605,0.3832,-0.0231,0.9362,0.1292,0.4297,0.1028,0.1544,7.5173
+moe-free-avg_diloco_K4_H256_s0,free-avg,256,all,uniform,4.0588,0.3782,-0.0237,0.939,0.0298,0.4255,0.1074,0.1561,7.5173
+moe-free-local_diloco_K4_H256_s0,free-local,256,all,uniform,4.059,0.3784,-0.0249,0.9402,0.0193,0.4235,0.1042,0.151,7.5173

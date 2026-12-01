@@ -1,0 +1,9 @@
+name,K,H,gap,moe_pen,agree
+dense_diloco_K2_H64_s0,2,64,0.1539,,
+moe-aux_diloco_K2_H64_s0,2,64,0.1768,0.0228,0.9576
+dense_diloco_K4_H64_s0,4,64,0.2217,,
+moe-aux_diloco_K4_H64_s0,4,64,0.2517,0.03,0.9531
+dense_diloco_K2_H256_s0,2,256,0.2604,,
+moe-aux_diloco_K2_H256_s0,2,256,0.279,0.0187,0.9428
+dense_diloco_K4_H256_s0,4,256,0.3536,,
+moe-aux_diloco_K4_H256_s0,4,256,0.3869,0.0333,0.9403
