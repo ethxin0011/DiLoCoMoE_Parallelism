@@ -1,0 +1,4 @@
+__pycache__/
+.jobs_*.json
+*.ipynb
+.ipynb_checkpoints/

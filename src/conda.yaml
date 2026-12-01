@@ -1,0 +1,15 @@
+name: moe-diloco
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu118
+      - torch==2.3.1+cu118
+      - numpy<2
+      - tiktoken
+      - pandas
+      - matplotlib
+      - azure-ai-ml
+      - azure-identity
